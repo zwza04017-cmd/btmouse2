@@ -1,0 +1,12 @@
+plugins { id "com.android.application" }
+android {
+    namespace "com.bt.mouse"
+    compileSdk 34
+    defaultConfig {
+        applicationId "com.bt.mouse"
+        minSdk 19
+        targetSdk 28
+        versionCode 1
+        versionName "1.0"
+    }
+}
